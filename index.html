@@ -1,6 +1,13 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Incident Credit Desk</title></head>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Incident Credit Desk</title><style>
+.header-details{display:flex;align-items:center;justify-content:flex-end;gap:.6rem;flex-wrap:wrap}
+.built-on{display:inline-flex;align-items:center;gap:.45rem;padding:.45rem .65rem;border:1px solid var(--line);color:#fff;text-decoration:none;font:650 .75rem system-ui;white-space:nowrap}
+.built-on img{display:block;width:20px;height:20px;object-fit:contain}
+.built-on:hover{border-color:var(--lime)}
+@media(max-width:540px){header{flex-wrap:wrap;justify-content:flex-start;gap:.65rem;padding:.8rem 0}.header-details{justify-content:flex-start}}
+</style>
+</head>
 <body><main>
-<header><div class="brand"><span class="logo">IC</span> INCIDENT CREDIT DESK</div><span class="badge">GENLAYER STUDIO DEV</span></header>
+<header><div class="brand"><span class="logo">IC</span> INCIDENT CREDIT DESK</div><div class="header-details"><a class="built-on" href="https://genlayer.com/" target="_blank" rel="noopener noreferrer"><img src="/genlayer-mark-white.svg" alt="" width="20" height="20">Built on GenLayer</a><span class="badge">GENLAYER STUDIO DEV</span></div></header>
 <section class="hero"><div class="kicker">01 / SERVICE RELIABILITY</div><h1>Turn incidents<br>into audit receipts<span>.</span></h1><p>Check a GitHub Actions interruption against a fixed demo SLA. GenLayer validators independently read the official status feed and agree on the same receipt.</p></section>
 <div class="grid">
 <section class="panel"><div class="kicker">02 / REVIEW AN INCIDENT</div><h2>Evidence intake</h2>
